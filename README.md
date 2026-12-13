@@ -1,7 +1,7 @@
 # fake-ffv2
 
-![version](https://img.shields.io/npm/v/zyvor-fakeff)
-![downloads](https://img.shields.io/npm/dm/zyvor-fakeff?label=downloads)
+![version](https://img.shields.io/npm/v/zyvor-fakeffv2)
+![downloads](https://img.shields.io/npm/dm/zyvor-fakeffv2?label=downloads)
 ![license](https://img.shields.io/badge/license-MIT-green)
 
 Fake Free Fire lobby card generator — support bot WA, Telegram, website, dan lainnya.
