@@ -1,9 +1,5 @@
 # fakeff
 
-![npm version](https://img.shields.io/npm/v/fakeff)
-![npm downloads](https://img.shields.io/npm/dm/fakeff)
-![license](https://img.shields.io/npm/l/fakeff)
-
 Fake Free Fire lobby card generator — support bot WA, Telegram, website, dan lainnya.
 
 ## Preview
